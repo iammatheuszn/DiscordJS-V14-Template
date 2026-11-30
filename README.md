@@ -18,7 +18,7 @@ Template base para bots Discord com JavaScript, arquitetura separada por comando
 ## Instalação
 
 1. Instale o [Node.js](https://nodejs.org/).
-2. Copie `config.example.json` para `config.json`.
+2. Copie `config.json.example` para `config.json`.
 3. Insira o token do bot no campo `token` de `config.json`.
 4. Execute `start.bat`.
 
@@ -33,7 +33,7 @@ O `start.bat` verifica todas as dependências do projeto com o npm. Quando houve
 │   │   └── ping.js
 │   ├── events
 │   └── functions
-├── config.example.json
+├── config.json.example
 ├── index.js
 ├── start.bat
 └── package.json
