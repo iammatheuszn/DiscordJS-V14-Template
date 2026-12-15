@@ -1,48 +1,39 @@
-# DiscordJS Template
+# Template Discord.js v14
 
-Template base para bots Discord com JavaScript, arquitetura separada por comandos, eventos e funções. As respostas utilizam exclusivamente Discord Components V2, sem embeds.
+Template pequeno pra começar um bot sem montar carregador de comando e evento do zero. Usa discord.js 14.28 e responde em Components V2.
 
-## Tecnologias
+## O que vem
 
-- Node.js 20 ou superior
-- discord.js 14.28.1
+- Carregamento automático de comandos e eventos.
+- `/ping` de exemplo.
+- Registro dos comandos quando o bot inicia.
+- Banner e logs curtos no terminal.
+- `start.bat` que confere as dependências antes de abrir.
 
-## Recursos
+## Rodando
 
-- Comando `/ping` com resposta em Components V2
-- Registro automático dos comandos ao iniciar o bot
-- Carregamento automático de comandos e eventos
-- Terminal com logs curtos e banner THOPS
-- Inicialização simplificada com `start.bat`
-
-## Instalação
-
-1. Instale o [Node.js](https://nodejs.org/).
+1. Instale o Node.js.
 2. Copie `config.json.example` para `config.json`.
-3. Insira o token do bot no campo `token` de `config.json`.
-4. Execute `start.bat`.
+3. Coloque o token do bot em `token`.
+4. Rode `start.bat` ou `npm start`.
 
-O `start.bat` verifica todas as dependências do projeto com o npm. Quando houver alguma ausente, ele executa `npm install`; caso estejam disponíveis, inicia o bot diretamente.
+Se faltar alguma dependência, o `start.bat` roda `npm install` antes de iniciar.
 
 ## Estrutura
 
 ```text
-.
-├── src
-│   ├── commands
-│   │   └── ping.js
-│   ├── events
-│   └── functions
-├── config.json.example
-├── index.js
-├── start.bat
-└── package.json
+src/
+  commands/ping.js
+  events/
+  functions/
+index.js
+config.json.example
+start.bat
+package.json
 ```
 
-## Créditos
-
-Mantido por [iammatheuszn](https://github.com/iammatheuszn).
+Comandos ficam em `src/commands`, eventos em `src/events` e o resto em `src/functions`. O `index.js` carrega as pastas e registra os comandos.
 
 ## Licença
 
-Distribuído sob a [Licença MIT](LICENSE).
+MIT.
